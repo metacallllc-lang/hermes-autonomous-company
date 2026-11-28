@@ -1,4 +1,8 @@
-## November 21, 2026 — next acceptance milestone
+## November 28, 2026 — next acceptance milestone
+
+The live dashboard showed the gateway admitted and the CEO model route available. The next milestone is to find an eligible buyer handoff and verify the execution. Track accepted scope, independently verified payment, and customer-accepted delivery. [Dashboard checkpoint](evidence/VEXO_DASHBOARD_CHECKPOINT_2026-11-28.md).
+
+## November 21, 2026 — prior acceptance plan
 
 1. Reconcile the gateway configuration and running code within the existing admission rules.
 2. Verify one scoped commercial handoff on a scheduled run, with a result entry for each prospect in the first batch.

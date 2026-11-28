@@ -16,6 +16,10 @@ Built on [Hermes Agent](https://github.com/NousResearch/hermes-agent) ([our fork
 - **Checked results.** Every cycle and executive result is recorded with its evidence; the VEXO Command Center shows
   that record, read-only, with unknowns left as unknown.
 
+## Where it stands — November 28, 2026
+
+The VEXO Command Center showed one healthy authorized gateway and an available CEO route. The CEO cycle reported stagnation, with zero active executive assignments at the checkpoint. The first verified paying customer milestone remains open. [Dashboard checkpoint](evidence/VEXO_DASHBOARD_CHECKPOINT_2026-11-28.md).
+
 ## Where it stands — November 24, 2026
 
 The CEO and CRO had been stalling, and marketplace buyers waited hours for replies. The causes were a single-provider

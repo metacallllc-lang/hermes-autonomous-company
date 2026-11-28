@@ -1,5 +1,9 @@
 # Current verified company state
 
+## November 28 — VEXO dashboard checkpoint
+
+The live dashboard showed a healthy authorized gateway, an available CEO route, and an armed schedule. Its latest cycle reported stagnation after the no-effect threshold, with zero active executive assignments. The dashboard listed commercial discovery as the next condition and showed the first verified paying customer milestone as open. [Dashboard checkpoint and scope](evidence/VEXO_DASHBOARD_CHECKPOINT_2026-11-28.md).
+
 ## November 24 — scenario simulator and the faults it found
 
 The loop code was then run through randomized scenarios in an isolated simulator. Before repairs, 42 of 120 broke a rule; after

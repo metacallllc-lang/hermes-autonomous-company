@@ -1,3 +1,7 @@
+## November 28 — VEXO dashboard checkpoint
+
+[Live dashboard checkpoint](evidence/VEXO_DASHBOARD_CHECKPOINT_2026-11-28.md) records healthy gateway admission and an available CEO route alongside stagnation and the open first-customer milestone.
+
 ## November 24 — scenario simulator
 
 [Scenario simulator and the faults it found](evidence/SCENARIO_SIMULATOR_2026-11-24.md): isolation checks, before and after results, repairs and what the simulator does not cover. No commercial success claimed.

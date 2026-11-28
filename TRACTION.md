@@ -1,4 +1,8 @@
-## November 21 — current commercial and engineering evidence
+## November 28 — commercial dashboard checkpoint
+
+The Command Center still showed the first verified paying customer milestone as open. Aggregate cash and revenue were marked unknown. Its latest CEO cycle reported stagnation, with zero active executive assignments. [Dashboard checkpoint](evidence/VEXO_DASHBOARD_CHECKPOINT_2026-11-28.md).
+
+## November 21 — commercial and engineering checkpoint
 
 The weekly scorecard records **zero verified customer payments, zero invoices, and zero deliveries**. Seven experiments were active and each measured zero against its target. The first CRO assignment failed result verification. Two scheduled wakes confirmed the repaired scheduler refusal path. Gateway admission and an independently verified customer outcome remain open. [Evidence](evidence/FIRST_CUSTOMER_AND_ADMISSION_2026-11-21.md).
 

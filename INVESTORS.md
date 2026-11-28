@@ -1,3 +1,7 @@
+## November 28, 2026 — operating checkpoint
+
+The live dashboard showed a healthy authorized gateway and an available CEO route. The latest cycle reported stagnation and the first verified paying customer milestone was still open. The operating milestone is a governed buyer handoff, verified payment, and accepted delivery. [Dashboard checkpoint](evidence/VEXO_DASHBOARD_CHECKPOINT_2026-11-28.md).
+
 ## November 21, 2026 — operating evidence and current milestone
 
 MetaBot is testing the path from a governed buyer handoff to collected revenue and customer-accepted delivery. The scheduler's latest refusal repair was observed on two native wakes. The first CRO assignment failed result verification. The weekly scorecard records zero verified customer payments and zero deliveries. [Current evidence](evidence/FIRST_CUSTOMER_AND_ADMISSION_2026-11-21.md).
